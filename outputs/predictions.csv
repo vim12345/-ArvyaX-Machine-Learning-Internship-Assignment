@@ -1,0 +1,121 @@
+id,predicted_state,predicted_intensity,confidence,uncertain_flag,what_to_do,when_to_do,message
+10001,focused,2,0.9504511,0,rest,tonight,You seem focused. A good next step could be rest. Take it step by step.
+10002,mixed,4,0.40387222,1,pause,later_today,It seems you're feeling quite mixed. Let's take a moment. Try pause to stabilize.
+10003,focused,4,0.39451712,1,pause,later_today,It seems you're feeling quite focused. Let's take a moment. Try pause to stabilize.
+10004,focused,3,0.9655995,0,light_planning,within_15_min,You seem focused. A good next step could be light_planning. Take it step by step.
+10005,calm,5,0.3862599,1,pause,later_today,It seems you're feeling quite calm. Let's take a moment. Try pause to stabilize.
+10006,mixed,4,0.85688156,0,pause,later_today,It seems you're feeling quite mixed. Let's take a moment. Try pause to stabilize.
+10007,restless,2,0.85941607,0,rest,tonight,You seem restless. A good next step could be rest. Take it step by step.
+10008,overwhelmed,2,0.93324155,0,light_planning,within_15_min,You seem overwhelmed. A good next step could be light_planning. Take it step by step.
+10009,restless,4,0.98417616,0,pause,later_today,It seems you're feeling quite restless. Let's take a moment. Try pause to stabilize.
+10010,overwhelmed,3,0.9547255,0,pause,later_today,You seem overwhelmed. A good next step could be pause. Take it step by step.
+10011,overwhelmed,4,0.86078537,0,light_planning,within_15_min,It seems you're feeling quite overwhelmed. Let's take a moment. Try light_planning to stabilize.
+10012,restless,4,0.5947762,1,light_planning,within_15_min,It seems you're feeling quite restless. Let's take a moment. Try light_planning to stabilize.
+10013,neutral,3,0.5592498,1,pause,later_today,You seem neutral. A good next step could be pause. Take it step by step.
+10014,focused,3,0.89308596,0,light_planning,within_15_min,You seem focused. A good next step could be light_planning. Take it step by step.
+10015,calm,4,0.6794534,0,pause,later_today,It seems you're feeling quite calm. Let's take a moment. Try pause to stabilize.
+10016,neutral,4,0.9758227,0,pause,later_today,It seems you're feeling quite neutral. Let's take a moment. Try pause to stabilize.
+10017,mixed,1,0.99563235,0,light_planning,within_15_min,You seem mixed. A good next step could be light_planning. Take it step by step.
+10018,mixed,3,0.9254256,0,rest,tonight,You seem mixed. A good next step could be rest. Take it step by step.
+10019,focused,4,0.3784228,1,pause,later_today,It seems you're feeling quite focused. Let's take a moment. Try pause to stabilize.
+10020,calm,4,0.44091833,1,pause,later_today,It seems you're feeling quite calm. Let's take a moment. Try pause to stabilize.
+10021,overwhelmed,3,0.86325306,0,rest,tonight,You seem overwhelmed. A good next step could be rest. Take it step by step.
+10022,calm,2,0.97837013,0,pause,later_today,You seem calm. A good next step could be pause. Take it step by step.
+10023,neutral,4,0.9596039,0,rest,tonight,It seems you're feeling quite neutral. Let's take a moment. Try rest to stabilize.
+10024,neutral,5,0.88874453,0,rest,tonight,It seems you're feeling quite neutral. Let's take a moment. Try rest to stabilize.
+10025,calm,5,0.33673018,1,pause,later_today,It seems you're feeling quite calm. Let's take a moment. Try pause to stabilize.
+10026,overwhelmed,1,0.9597404,0,light_planning,within_15_min,You seem overwhelmed. A good next step could be light_planning. Take it step by step.
+10027,mixed,5,0.9712749,0,rest,tonight,It seems you're feeling quite mixed. Let's take a moment. Try rest to stabilize.
+10028,mixed,5,0.9637854,0,light_planning,within_15_min,It seems you're feeling quite mixed. Let's take a moment. Try light_planning to stabilize.
+10029,overwhelmed,4,0.9898552,0,movement,within_15_min,It seems you're feeling quite overwhelmed. Let's take a moment. Try movement to stabilize.
+10030,mixed,1,0.47757807,1,pause,later_today,You seem mixed. A good next step could be pause. Take it step by step.
+10031,focused,1,0.89243907,0,light_planning,within_15_min,You seem focused. A good next step could be light_planning. Take it step by step.
+10032,restless,3,0.51803124,1,pause,later_today,You seem restless. A good next step could be pause. Take it step by step.
+10033,overwhelmed,4,0.9945615,0,light_planning,within_15_min,It seems you're feeling quite overwhelmed. Let's take a moment. Try light_planning to stabilize.
+10034,neutral,4,0.89764774,0,rest,tonight,It seems you're feeling quite neutral. Let's take a moment. Try rest to stabilize.
+10035,focused,4,0.92563635,0,pause,later_today,It seems you're feeling quite focused. Let's take a moment. Try pause to stabilize.
+10036,restless,5,0.78314024,0,light_planning,within_15_min,It seems you're feeling quite restless. Let's take a moment. Try light_planning to stabilize.
+10037,overwhelmed,2,0.6817418,0,light_planning,within_15_min,You seem overwhelmed. A good next step could be light_planning. Take it step by step.
+10038,focused,3,0.95520777,0,pause,later_today,You seem focused. A good next step could be pause. Take it step by step.
+10039,mixed,2,0.93028337,0,rest,tonight,You seem mixed. A good next step could be rest. Take it step by step.
+10040,mixed,5,0.7858505,0,rest,tonight,It seems you're feeling quite mixed. Let's take a moment. Try rest to stabilize.
+10041,overwhelmed,4,0.86602795,0,pause,later_today,It seems you're feeling quite overwhelmed. Let's take a moment. Try pause to stabilize.
+10042,calm,1,0.8162343,0,light_planning,within_15_min,You seem calm. A good next step could be light_planning. Take it step by step.
+10043,restless,1,0.58687514,1,pause,later_today,You seem restless. A good next step could be pause. Take it step by step.
+10044,calm,1,0.665365,0,pause,later_today,You seem calm. A good next step could be pause. Take it step by step.
+10045,restless,5,0.9375028,0,light_planning,within_15_min,It seems you're feeling quite restless. Let's take a moment. Try light_planning to stabilize.
+10046,focused,5,0.9588023,0,pause,later_today,It seems you're feeling quite focused. Let's take a moment. Try pause to stabilize.
+10047,focused,5,0.70852005,0,pause,later_today,It seems you're feeling quite focused. Let's take a moment. Try pause to stabilize.
+10048,calm,5,0.42366794,1,pause,later_today,It seems you're feeling quite calm. Let's take a moment. Try pause to stabilize.
+10049,restless,3,0.9572412,0,rest,tonight,You seem restless. A good next step could be rest. Take it step by step.
+10050,restless,4,0.7096241,0,movement,within_15_min,It seems you're feeling quite restless. Let's take a moment. Try movement to stabilize.
+10051,calm,3,0.9766791,0,pause,later_today,You seem calm. A good next step could be pause. Take it step by step.
+10052,calm,3,0.5519971,1,pause,later_today,You seem calm. A good next step could be pause. Take it step by step.
+10053,calm,5,0.9590957,0,light_planning,within_15_min,It seems you're feeling quite calm. Let's take a moment. Try light_planning to stabilize.
+10054,overwhelmed,4,0.96465474,0,pause,later_today,It seems you're feeling quite overwhelmed. Let's take a moment. Try pause to stabilize.
+10055,mixed,2,0.9911514,0,pause,later_today,You seem mixed. A good next step could be pause. Take it step by step.
+10056,focused,4,0.57506305,1,pause,later_today,It seems you're feeling quite focused. Let's take a moment. Try pause to stabilize.
+10057,overwhelmed,3,0.9379563,0,light_planning,within_15_min,You seem overwhelmed. A good next step could be light_planning. Take it step by step.
+10058,overwhelmed,4,0.8049983,0,pause,later_today,It seems you're feeling quite overwhelmed. Let's take a moment. Try pause to stabilize.
+10059,mixed,3,0.822421,0,pause,later_today,You seem mixed. A good next step could be pause. Take it step by step.
+10060,neutral,1,0.4121872,1,pause,later_today,You seem neutral. A good next step could be pause. Take it step by step.
+10061,calm,5,0.66223365,0,pause,later_today,It seems you're feeling quite calm. Let's take a moment. Try pause to stabilize.
+10062,calm,2,0.9402624,0,pause,later_today,You seem calm. A good next step could be pause. Take it step by step.
+10063,restless,5,0.4960385,1,pause,later_today,It seems you're feeling quite restless. Let's take a moment. Try pause to stabilize.
+10064,neutral,4,0.4865448,1,pause,later_today,It seems you're feeling quite neutral. Let's take a moment. Try pause to stabilize.
+10065,neutral,5,0.937964,0,pause,later_today,It seems you're feeling quite neutral. Let's take a moment. Try pause to stabilize.
+10066,restless,1,0.9732301,0,rest,tonight,You seem restless. A good next step could be rest. Take it step by step.
+10067,restless,5,0.80543315,0,rest,tonight,It seems you're feeling quite restless. Let's take a moment. Try rest to stabilize.
+10068,overwhelmed,5,0.9821275,0,movement,within_15_min,It seems you're feeling quite overwhelmed. Let's take a moment. Try movement to stabilize.
+10069,neutral,2,0.9592733,0,pause,later_today,You seem neutral. A good next step could be pause. Take it step by step.
+10070,restless,1,0.66100717,0,rest,tonight,You seem restless. A good next step could be rest. Take it step by step.
+10071,mixed,1,0.57325673,1,light_planning,within_15_min,You seem mixed. A good next step could be light_planning. Take it step by step.
+10072,neutral,4,0.64133817,0,pause,later_today,It seems you're feeling quite neutral. Let's take a moment. Try pause to stabilize.
+10073,restless,4,0.7280202,0,rest,tonight,It seems you're feeling quite restless. Let's take a moment. Try rest to stabilize.
+10074,mixed,1,0.9974753,0,movement,within_15_min,You seem mixed. A good next step could be movement. Take it step by step.
+10075,focused,3,0.41895694,1,pause,later_today,You seem focused. A good next step could be pause. Take it step by step.
+10076,mixed,3,0.5404456,1,light_planning,within_15_min,You seem mixed. A good next step could be light_planning. Take it step by step.
+10077,neutral,2,0.9806999,0,rest,tonight,You seem neutral. A good next step could be rest. Take it step by step.
+10078,restless,5,0.9720659,0,light_planning,within_15_min,It seems you're feeling quite restless. Let's take a moment. Try light_planning to stabilize.
+10079,restless,4,0.7476996,0,rest,tonight,It seems you're feeling quite restless. Let's take a moment. Try rest to stabilize.
+10080,calm,4,0.5429251,1,pause,later_today,It seems you're feeling quite calm. Let's take a moment. Try pause to stabilize.
+10081,restless,2,0.98560494,0,rest,tonight,You seem restless. A good next step could be rest. Take it step by step.
+10082,mixed,2,0.22884387,1,pause,later_today,You seem mixed. A good next step could be pause. Take it step by step.
+10083,neutral,3,0.77343345,0,pause,later_today,You seem neutral. A good next step could be pause. Take it step by step.
+10084,overwhelmed,3,0.9913901,0,light_planning,within_15_min,You seem overwhelmed. A good next step could be light_planning. Take it step by step.
+10085,calm,1,0.5067155,1,rest,tonight,You seem calm. A good next step could be rest. Take it step by step.
+10086,neutral,4,0.9152056,0,rest,tonight,It seems you're feeling quite neutral. Let's take a moment. Try rest to stabilize.
+10087,mixed,2,0.89414823,0,rest,tonight,You seem mixed. A good next step could be rest. Take it step by step.
+10088,neutral,5,0.99185526,0,pause,later_today,It seems you're feeling quite neutral. Let's take a moment. Try pause to stabilize.
+10089,calm,3,0.95043296,0,rest,tonight,You seem calm. A good next step could be rest. Take it step by step.
+10090,mixed,5,0.92372805,0,pause,later_today,It seems you're feeling quite mixed. Let's take a moment. Try pause to stabilize.
+10091,neutral,3,0.962783,0,movement,within_15_min,You seem neutral. A good next step could be movement. Take it step by step.
+10092,overwhelmed,4,0.56327516,1,light_planning,within_15_min,It seems you're feeling quite overwhelmed. Let's take a moment. Try light_planning to stabilize.
+10093,mixed,5,0.98908573,0,rest,tonight,It seems you're feeling quite mixed. Let's take a moment. Try rest to stabilize.
+10094,focused,4,0.76987714,0,light_planning,within_15_min,It seems you're feeling quite focused. Let's take a moment. Try light_planning to stabilize.
+10095,overwhelmed,3,0.90051985,0,rest,tonight,You seem overwhelmed. A good next step could be rest. Take it step by step.
+10096,overwhelmed,4,0.56536984,1,light_planning,within_15_min,It seems you're feeling quite overwhelmed. Let's take a moment. Try light_planning to stabilize.
+10097,mixed,3,0.9640942,0,pause,later_today,You seem mixed. A good next step could be pause. Take it step by step.
+10098,overwhelmed,5,0.8775842,0,rest,tonight,It seems you're feeling quite overwhelmed. Let's take a moment. Try rest to stabilize.
+10099,mixed,1,0.9653301,0,light_planning,within_15_min,You seem mixed. A good next step could be light_planning. Take it step by step.
+10100,mixed,4,0.6562387,0,movement,within_15_min,It seems you're feeling quite mixed. Let's take a moment. Try movement to stabilize.
+10101,calm,4,0.5609321,1,rest,tonight,It seems you're feeling quite calm. Let's take a moment. Try rest to stabilize.
+10102,overwhelmed,5,0.8829373,0,rest,tonight,It seems you're feeling quite overwhelmed. Let's take a moment. Try rest to stabilize.
+10103,calm,5,0.9648789,0,light_planning,within_15_min,It seems you're feeling quite calm. Let's take a moment. Try light_planning to stabilize.
+10104,mixed,2,0.896457,0,rest,tonight,You seem mixed. A good next step could be rest. Take it step by step.
+10105,calm,5,0.31261006,1,pause,later_today,It seems you're feeling quite calm. Let's take a moment. Try pause to stabilize.
+10106,neutral,5,0.69030565,0,pause,later_today,It seems you're feeling quite neutral. Let's take a moment. Try pause to stabilize.
+10107,focused,2,0.45997816,1,pause,later_today,You seem focused. A good next step could be pause. Take it step by step.
+10108,mixed,4,0.91285145,0,light_planning,within_15_min,It seems you're feeling quite mixed. Let's take a moment. Try light_planning to stabilize.
+10109,neutral,1,0.6095035,0,movement,within_15_min,You seem neutral. A good next step could be movement. Take it step by step.
+10110,calm,1,0.5540293,1,rest,tonight,You seem calm. A good next step could be rest. Take it step by step.
+10111,mixed,5,0.938047,0,light_planning,within_15_min,It seems you're feeling quite mixed. Let's take a moment. Try light_planning to stabilize.
+10112,mixed,2,0.80834675,0,light_planning,within_15_min,You seem mixed. A good next step could be light_planning. Take it step by step.
+10113,calm,3,0.9727472,0,light_planning,within_15_min,You seem calm. A good next step could be light_planning. Take it step by step.
+10114,calm,2,0.3855597,1,pause,later_today,You seem calm. A good next step could be pause. Take it step by step.
+10115,calm,3,0.9946808,0,movement,within_15_min,You seem calm. A good next step could be movement. Take it step by step.
+10116,overwhelmed,3,0.98240745,0,pause,later_today,You seem overwhelmed. A good next step could be pause. Take it step by step.
+10117,neutral,5,0.34679627,1,pause,later_today,It seems you're feeling quite neutral. Let's take a moment. Try pause to stabilize.
+10118,focused,1,0.89937466,0,pause,later_today,You seem focused. A good next step could be pause. Take it step by step.
+10119,mixed,4,0.85478806,0,pause,later_today,It seems you're feeling quite mixed. Let's take a moment. Try pause to stabilize.
+10120,restless,3,0.5037913,1,pause,later_today,You seem restless. A good next step could be pause. Take it step by step.
